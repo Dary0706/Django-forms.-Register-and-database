@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>Register</title>
+        <style>
+            body{
+                text-align: center;
+                height: 1080px;
+            }
+            div{
+                position: relative;
+                top: 250px;
+            }
+            h1{
+                font-size: 45px;
+            }
+            .forms{width:250px;height: 25px;border-radius:3px;}
+            p{
+                font-size: 25px
+            }
+            #baton{width:100px; height:35}
+        </style>
+    </head>
+    <body>
+        <div>
+            <h1>Регистрация</h1> <br>
+
+            <form method="post" action="profile/">
+
+            {% csrf_token %}
+
+            <table>
+                <p>Name:  <input name="name" class="forms"></p>
+                <p>Name:  <input name="age" type="number" class="forms"></p>
+                <p>Email:  <input name="email" type="email" class="forms"></p>
+            </table>
+            <input type="submit" id="baton" value="Send" />
+        </form>
+        </div>
+    </body>
+</html>
